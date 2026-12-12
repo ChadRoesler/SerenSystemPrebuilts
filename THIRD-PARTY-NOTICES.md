@@ -7,7 +7,7 @@ platform folder gets a generated `NOTICES` file saying the same thing; this is
 the source of that text.
 
 | Artifact in the folder | Built from | License | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `torch-*.whl`, `torchvision-*.whl` | [pytorch/pytorch](https://github.com/pytorch/pytorch), [pytorch/vision](https://github.com/pytorch/vision) | BSD-3-Clause | Compiled here for one CUDA arch. The wheel bundles PyTorch's own third-party notices under `torch/` inside the wheel. |
 | `llama-server-*` | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | MIT | Statically linked against ggml (MIT). Links the CUDA runtime, which is NVIDIA's and is **not** in the release. |
 | `bitsandbytes-*.whl` | [bitsandbytes-foundation/bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | MIT | Version stamped `+sm<arch>` so `pip show` says which build it is. |

@@ -20,7 +20,7 @@ artifacts for an `sm_121` GPU. Pass `--platform spark` and it stops asking.
 ### Jetson Builds
 
 | Artifact | Notes |
-|---|---|
+| --- | --- |
 | `llama-server-<jp>-<platform>-aarch64` | llama.cpp server binary built with CUDA for the detected platform |
 | `whisper-server-<jp>-<platform>-aarch64` | whisper.cpp speech-to-text server, the same static CUDA build as llama-server (`--whisper`, pinned in `lib/pins.sh`) |
 | `torch-<ver>-cp3XX-*.whl` | PyTorch wheel, built from source against this box's CUDA arch |
@@ -78,7 +78,7 @@ The versions are not "whatever the index serves today" — they are pinned per
 platform in `detect_platform`, and each pin has a reason written next to it.
 
 | | Xavier (jp5) | Orin (jp6) | Spark (jp7) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | CUDA arch | `sm_72` | `sm_87` | `sm_121` |
 | Python | 3.10.14 | 3.10.14 | 3.12.8 |
 | PyTorch | 2.1.0 | 2.11.0 | 2.11.0 |
@@ -126,7 +126,7 @@ tag follows the same `YYYYMMDD_<platform>` rule as the Jetson folders, with
 `host-focal-x86_64` as the platform.
 
 | Artifact | Notes |
-|---|---|
+| --- | --- |
 | `python-3.10.14-focal-x86_64.tar.gz` | Python 3.10 from python.org source, `altinstall` layout, extracts to `/usr/local` |
 | `libsqlite3-3.45.1-focal-x86_64.tar.gz` | SQLite 3.45 (FTS5, JSON1) for ChromaDB; Python above is linked against it |
 | `PROVENANCE-host-focal-x86_64.txt`, `SHA256SUMS` | the same records the Jetson folders carry |
